@@ -161,7 +161,7 @@ curl http://localhost:8080/api/auth/me \
 ## Development Notes
 
 - API runs via Air using `.air.toml`.
-- Build target for Air is `./cmd/server` and binary output is `tmp/main`.
+- Build target for Air is `./cmd/server` and binary output is `/tmp/main` inside the container.
 - Password hashing is handled in the `usecase` layer.
 - Refresh tokens are persisted as SHA-256 hashes in `refresh_tokens` table.
 - Existing `/users` routes are now JWT-protected.
@@ -193,7 +193,7 @@ make migrate args=up
 
 Ensure `.air.toml` has:
 
-- `cmd = "go build -o ./tmp/main ./cmd/server"`
+- `cmd = "go build -o /tmp/main ./cmd/server"`
 
 Then restart backend:
 

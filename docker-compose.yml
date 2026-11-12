@@ -1,4 +1,8 @@
 volumes:
+  # Shared by the Go dev services so rebuilds reuse one compile cache
+  # (the Go cache is concurrency-safe) and it survives container recreates.
+  go_build_cache:
+  go_mod_cache:
   db_data:
 services:
   backend:
@@ -9,6 +13,8 @@ services:
       - "8080:8080"
     volumes:
       - .:/app
+      - go_build_cache:/root/.cache/go-build
+      - go_mod_cache:/go/pkg/mod
     environment:
       - DB_HOST=db
       - DB_PORT=3306
