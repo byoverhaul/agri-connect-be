@@ -6,8 +6,8 @@ import (
 	"errors"
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/domain"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/infrastructure/security"
+	"github.com/byoverhaul/golang-clean-architecture/internal/domain"
+	"github.com/byoverhaul/golang-clean-architecture/internal/infrastructure/security"
 )
 
 type AuthRepository interface {

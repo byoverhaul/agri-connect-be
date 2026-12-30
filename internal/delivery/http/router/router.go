@@ -1,11 +1,11 @@
 package router
 
 import (
+	"github.com/byoverhaul/golang-clean-architecture/internal/delivery/http/handler"
+	"github.com/byoverhaul/golang-clean-architecture/internal/delivery/http/middleware"
+	"github.com/byoverhaul/golang-clean-architecture/internal/infrastructure/security"
+	"github.com/byoverhaul/golang-clean-architecture/internal/usecase"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/delivery/http/handler"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/delivery/http/middleware"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/infrastructure/security"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/usecase"
 )
 
 func Setup(app *fiber.App, userUsecase *usecase.UserUsecase, authUsecase *usecase.AuthUsecase, jwtService *security.JWTService) {

@@ -3,8 +3,8 @@ package repository
 import (
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/domain"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/models"
+	"github.com/byoverhaul/golang-clean-architecture/internal/domain"
+	"github.com/byoverhaul/golang-clean-architecture/internal/models"
 	"gorm.io/gorm"
 )
 

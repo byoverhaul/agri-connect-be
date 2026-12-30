@@ -3,11 +3,11 @@ package handler
 import (
 	"errors"
 
+	authdto "github.com/byoverhaul/golang-clean-architecture/internal/delivery/http/dto/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/domain"
+	"github.com/byoverhaul/golang-clean-architecture/internal/infrastructure/logger"
+	"github.com/byoverhaul/golang-clean-architecture/internal/usecase"
 	"github.com/gofiber/fiber/v3"
-	authdto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/delivery/http/dto/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/domain"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/infrastructure/logger"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/usecase"
 )
 
 type AuthHandler struct {

@@ -3,14 +3,14 @@ package main
 import (
 	"log"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/config"
+	"github.com/byoverhaul/golang-clean-architecture/internal/delivery/http/router"
+	"github.com/byoverhaul/golang-clean-architecture/internal/infrastructure/database"
+	"github.com/byoverhaul/golang-clean-architecture/internal/infrastructure/logger"
+	"github.com/byoverhaul/golang-clean-architecture/internal/infrastructure/security"
+	"github.com/byoverhaul/golang-clean-architecture/internal/repository"
+	"github.com/byoverhaul/golang-clean-architecture/internal/usecase"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/config"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/delivery/http/router"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/infrastructure/database"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/infrastructure/logger"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/infrastructure/security"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/repository"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/usecase"
 )
 
 func main() {

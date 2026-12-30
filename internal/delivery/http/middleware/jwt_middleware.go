@@ -3,8 +3,8 @@ package middleware
 import (
 	"strings"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/infrastructure/security"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/infrastructure/security"
 )
 
 func JWTAuth(tokenService *security.JWTService) fiber.Handler {

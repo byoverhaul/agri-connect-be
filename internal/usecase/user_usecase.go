@@ -1,6 +1,6 @@
 package usecase
 
-import "github.com/rifkifajarramadhani/golang-clean-architecture/internal/domain"
+import "github.com/byoverhaul/golang-clean-architecture/internal/domain"
 
 type UserRepository interface {
 	Create(user *domain.User) error
